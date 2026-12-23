@@ -1,0 +1,211 @@
+{
+  "architecture": "resnet18",
+  "image_size": 224,
+  "epochs": 12,
+  "views": {
+    "full": {
+      "runs": 25,
+      "accuracy_mean": 0.739012,
+      "accuracy_sd": 0.03528,
+      "auc_mean": 0.822882,
+      "auc_sd": 0.032215,
+      "sensitivity_mean": 0.702041,
+      "specificity_mean": 0.775984,
+      "found": {
+        "patients": 426,
+        "share": 0.701878,
+        "ci": [
+          0.656793,
+          0.743355
+        ]
+      },
+      "cleared": {
+        "patients": 426,
+        "share": 0.776056,
+        "ci": [
+          0.735091,
+          0.813949
+        ]
+      },
+      "found_by_severity": {
+        "NORMAL-PCR+": {
+          "patients": 76,
+          "share": 0.307895,
+          "ci": [
+            0.210913,
+            0.413342
+          ]
+        },
+        "MILD": {
+          "patients": 100,
+          "share": 0.568,
+          "ci": [
+            0.472154,
+            0.662667
+          ]
+        },
+        "MODERATE": {
+          "patients": 171,
+          "share": 0.830409,
+          "ci": [
+            0.767053,
+            0.879247
+          ]
+        },
+        "SEVERE": {
+          "patients": 79,
+          "share": 0.972152,
+          "ci": [
+            0.912314,
+            0.99303
+          ]
+        }
+      }
+    },
+    "frame": {
+      "runs": 5,
+      "accuracy_mean": 0.651546,
+      "accuracy_sd": 0.047831,
+      "auc_mean": 0.720215,
+      "auc_sd": 0.038932,
+      "sensitivity_mean": 0.65513,
+      "specificity_mean": 0.647962,
+      "found": {
+        "patients": 426,
+        "share": 0.65493,
+        "ci": [
+          0.608582,
+          0.698508
+        ]
+      },
+      "cleared": {
+        "patients": 426,
+        "share": 0.647887,
+        "ci": [
+          0.601394,
+          0.691738
+        ]
+      },
+      "found_by_severity": {
+        "NORMAL-PCR+": {
+          "patients": 76,
+          "share": 0.381579,
+          "ci": [
+            0.280571,
+            0.493982
+          ]
+        },
+        "MILD": {
+          "patients": 100,
+          "share": 0.63,
+          "ci": [
+            0.532205,
+            0.718176
+          ]
+        },
+        "MODERATE": {
+          "patients": 171,
+          "share": 0.748538,
+          "ci": [
+            0.678537,
+            0.807617
+          ]
+        },
+        "SEVERE": {
+          "patients": 79,
+          "share": 0.746835,
+          "ci": [
+            0.641057,
+            0.829721
+          ]
+        }
+      }
+    },
+    "centre": {
+      "runs": 5,
+      "accuracy_mean": 0.75829,
+      "accuracy_sd": 0.027386,
+      "auc_mean": 0.830593,
+      "auc_sd": 0.051656,
+      "sensitivity_mean": 0.715896,
+      "specificity_mean": 0.800684,
+      "found": {
+        "patients": 426,
+        "share": 0.715962,
+        "ci": [
+          0.671358,
+          0.756707
+        ]
+      },
+      "cleared": {
+        "patients": 426,
+        "share": 0.800469,
+        "ci": [
+          0.759908,
+          0.83566
+        ]
+      },
+      "found_by_severity": {
+        "NORMAL-PCR+": {
+          "patients": 76,
+          "share": 0.328947,
+          "ci": [
+            0.233793,
+            0.440562
+          ]
+        },
+        "MILD": {
+          "patients": 100,
+          "share": 0.6,
+          "ci": [
+            0.502003,
+            0.690599
+          ]
+        },
+        "MODERATE": {
+          "patients": 171,
+          "share": 0.847953,
+          "ci": [
+            0.786539,
+            0.894078
+          ]
+        },
+        "SEVERE": {
+          "patients": 79,
+          "share": 0.949367,
+          "ci": [
+            0.876923,
+            0.980136
+          ]
+        }
+      }
+    }
+  },
+  "pixel_statistics_only": {
+    "n": 852,
+    "positives": 426,
+    "negatives": 426,
+    "threshold": 0.5,
+    "accuracy": 0.5293,
+    "accuracy_ci": [
+      0.4958,
+      0.5627
+    ],
+    "sensitivity": 0.5305,
+    "sensitivity_ci": [
+      0.4831,
+      0.5774
+    ],
+    "specificity": 0.5282,
+    "specificity_ci": [
+      0.4807,
+      0.5751
+    ],
+    "auc": 0.5435,
+    "auc_ci": [
+      0.5058,
+      0.5811
+    ],
+    "balanced_accuracy": 0.5293
+  }
+}

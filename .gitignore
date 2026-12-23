@@ -1,4 +1,22 @@
-dataset
-dataset - new
-dataset - original
-Vectorization and plotting.ipynb
+# Data and trained weights are downloaded or produced by the pipeline, never committed
+/data/
+/models/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store

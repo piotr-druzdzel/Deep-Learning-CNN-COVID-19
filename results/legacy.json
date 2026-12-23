@@ -1,0 +1,223 @@
+{
+  "weights": "legacy/2020/CNN_Model_21-Jun-2020_1619.h5",
+  "called_covid": {
+    "children_healthy": {
+      "n": 231,
+      "called_covid": 5,
+      "share": 0.021645,
+      "ci": [
+        0.00928,
+        0.04966
+      ]
+    },
+    "children_pneumonia": {
+      "n": 4245,
+      "called_covid": 488,
+      "share": 0.114959,
+      "ci": [
+        0.10571,
+        0.124904
+      ]
+    },
+    "adults_other_pneumonia": {
+      "n": 198,
+      "called_covid": 175,
+      "share": 0.883838,
+      "ci": [
+        0.83173,
+        0.921337
+      ]
+    },
+    "adults_covid_world": {
+      "n": 467,
+      "called_covid": 463,
+      "share": 0.991435,
+      "ci": [
+        0.978186,
+        0.996664
+      ]
+    },
+    "adults_covid_hannover": {
+      "n": 162,
+      "called_covid": 150,
+      "share": 0.925926,
+      "ci": [
+        0.874998,
+        0.957122
+      ]
+    },
+    "adults_healthy_spain": {
+      "n": 127,
+      "called_covid": 117,
+      "share": 0.92126,
+      "ci": [
+        0.861114,
+        0.95667
+      ]
+    },
+    "adults_findings_usa": {
+      "n": 1500,
+      "called_covid": 1428,
+      "share": 0.952,
+      "ci": [
+        0.93998,
+        0.961711
+      ]
+    },
+    "adults_healthy_usa": {
+      "n": 3000,
+      "called_covid": 2775,
+      "share": 0.925,
+      "ci": [
+        0.915022,
+        0.933891
+      ]
+    },
+    "adults_covid_granada": {
+      "n": 426,
+      "called_covid": 409,
+      "share": 0.960094,
+      "ci": [
+        0.937027,
+        0.974938
+      ]
+    },
+    "adults_negative_granada": {
+      "n": 426,
+      "called_covid": 374,
+      "share": 0.877934,
+      "ci": [
+        0.843426,
+        0.905688
+      ]
+    }
+  },
+  "covid_added_after_training": {
+    "n": 29,
+    "called_covid": 29,
+    "share": 1.0,
+    "ci": [
+      0.88303,
+      1.0
+    ]
+  },
+  "by_severity_granada": {
+    "NORMAL-PCR+": {
+      "n": 76,
+      "called_covid": 64,
+      "share": 0.842105,
+      "ci": [
+        0.743986,
+        0.907305
+      ]
+    },
+    "MILD": {
+      "n": 100,
+      "called_covid": 97,
+      "share": 0.97,
+      "ci": [
+        0.915481,
+        0.989745
+      ]
+    },
+    "MODERATE": {
+      "n": 171,
+      "called_covid": 169,
+      "share": 0.988304,
+      "ci": [
+        0.958364,
+        0.996787
+      ]
+    },
+    "SEVERE": {
+      "n": 79,
+      "called_covid": 79,
+      "share": 1.0,
+      "ci": [
+        0.953629,
+        1.0
+      ]
+    }
+  },
+  "test_as_in_2020": {
+    "n": 698,
+    "positives": 467,
+    "negatives": 231,
+    "threshold": 0.5,
+    "accuracy": 0.987106,
+    "accuracy_ci": [
+      0.975678,
+      0.993202
+    ],
+    "sensitivity": 0.991435,
+    "sensitivity_ci": [
+      0.978186,
+      0.996664
+    ],
+    "specificity": 0.978355,
+    "specificity_ci": [
+      0.95034,
+      0.99072
+    ],
+    "auc": 0.996793,
+    "auc_ci": [
+      0.991998,
+      0.999553
+    ],
+    "balanced_accuracy": 0.984895
+  },
+  "healthy_adults_vs_covid": {
+    "n": 3467,
+    "positives": 467,
+    "negatives": 3000,
+    "threshold": 0.5,
+    "accuracy": 0.198442,
+    "accuracy_ci": [
+      0.185504,
+      0.212049
+    ],
+    "sensitivity": 0.991435,
+    "sensitivity_ci": [
+      0.978186,
+      0.996664
+    ],
+    "specificity": 0.075,
+    "specificity_ci": [
+      0.066109,
+      0.084978
+    ],
+    "auc": 0.682482,
+    "auc_ci": [
+      0.658296,
+      0.706952
+    ],
+    "balanced_accuracy": 0.533217
+  },
+  "same_hospital": {
+    "n": 852,
+    "positives": 426,
+    "negatives": 426,
+    "threshold": 0.5,
+    "accuracy": 0.54108,
+    "accuracy_ci": [
+      0.50751,
+      0.574281
+    ],
+    "sensitivity": 0.960094,
+    "sensitivity_ci": [
+      0.937027,
+      0.974938
+    ],
+    "specificity": 0.122066,
+    "specificity_ci": [
+      0.094312,
+      0.156574
+    ],
+    "auc": 0.646727,
+    "auc_ci": [
+      0.607977,
+      0.683672
+    ],
+    "balanced_accuracy": 0.54108
+  }
+}

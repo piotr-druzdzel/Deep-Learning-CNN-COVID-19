@@ -1,0 +1,840 @@
+{
+  "images": {
+    "train": 3975,
+    "validation": 797,
+    "test": 795
+  },
+  "patients": 5143,
+  "covid_share": 0.1292,
+  "by_source": {
+    "actualmed": {
+      "not_covid": 127,
+      "covid": 58
+    },
+    "cohen": {
+      "not_covid": 216,
+      "covid": 467
+    },
+    "figure1": {
+      "not_covid": 5,
+      "covid": 32
+    },
+    "hannover": {
+      "not_covid": 0,
+      "covid": 162
+    },
+    "nih": {
+      "not_covid": 4500,
+      "covid": 0
+    }
+  },
+  "pixel_statistics_only": {
+    "n": 795,
+    "positives": 102,
+    "negatives": 693,
+    "threshold": 0.5,
+    "accuracy": 0.9182,
+    "accuracy_ci": [
+      0.8971,
+      0.9353
+    ],
+    "sensitivity": 0.6078,
+    "sensitivity_ci": [
+      0.5108,
+      0.697
+    ],
+    "specificity": 0.9639,
+    "specificity_ci": [
+      0.9473,
+      0.9754
+    ],
+    "auc": 0.9273,
+    "auc_ci": [
+      0.8962,
+      0.9539
+    ],
+    "balanced_accuracy": 0.7859
+  },
+  "views": {
+    "full": {
+      "test": {
+        "accuracy": {
+          "mean": 0.9488,
+          "min": 0.9434,
+          "max": 0.9535
+        },
+        "sensitivity": {
+          "mean": 0.9118,
+          "min": 0.902,
+          "max": 0.9314
+        },
+        "specificity": {
+          "mean": 0.9543,
+          "min": 0.9452,
+          "max": 0.961
+        },
+        "auc": {
+          "mean": 0.986,
+          "min": 0.9852,
+          "max": 0.9874
+        },
+        "n": 795,
+        "runs": [
+          {
+            "n": 795,
+            "positives": 102,
+            "negatives": 693,
+            "threshold": 0.5,
+            "accuracy": 0.9497,
+            "accuracy_ci": [
+              0.9322,
+              0.9628
+            ],
+            "sensitivity": 0.902,
+            "sensitivity_ci": [
+              0.8289,
+              0.9459
+            ],
+            "specificity": 0.9567,
+            "specificity_ci": [
+              0.9389,
+              0.9695
+            ],
+            "auc": 0.9853,
+            "auc_ci": [
+              0.9779,
+              0.9917
+            ],
+            "balanced_accuracy": 0.9293
+          },
+          {
+            "n": 795,
+            "positives": 102,
+            "negatives": 693,
+            "threshold": 0.5,
+            "accuracy": 0.9535,
+            "accuracy_ci": [
+              0.9365,
+              0.966
+            ],
+            "sensitivity": 0.902,
+            "sensitivity_ci": [
+              0.8289,
+              0.9459
+            ],
+            "specificity": 0.961,
+            "specificity_ci": [
+              0.9439,
+              0.9731
+            ],
+            "auc": 0.9874,
+            "auc_ci": [
+              0.9799,
+              0.993
+            ],
+            "balanced_accuracy": 0.9315
+          },
+          {
+            "n": 795,
+            "positives": 102,
+            "negatives": 693,
+            "threshold": 0.5,
+            "accuracy": 0.9434,
+            "accuracy_ci": [
+              0.9251,
+              0.9574
+            ],
+            "sensitivity": 0.9314,
+            "sensitivity_ci": [
+              0.8651,
+              0.9664
+            ],
+            "specificity": 0.9452,
+            "specificity_ci": [
+              0.9256,
+              0.9598
+            ],
+            "auc": 0.9852,
+            "auc_ci": [
+              0.9767,
+              0.9925
+            ],
+            "balanced_accuracy": 0.9383
+          }
+        ]
+      },
+      "granada": {
+        "accuracy": {
+          "mean": 0.6518,
+          "min": 0.6408,
+          "max": 0.6608
+        },
+        "sensitivity": {
+          "mean": 0.4178,
+          "min": 0.3897,
+          "max": 0.439
+        },
+        "specificity": {
+          "mean": 0.8858,
+          "min": 0.8826,
+          "max": 0.892
+        },
+        "auc": {
+          "mean": 0.7617,
+          "min": 0.756,
+          "max": 0.7726
+        },
+        "n": 852,
+        "runs": [
+          {
+            "n": 852,
+            "positives": 426,
+            "negatives": 426,
+            "threshold": 0.5,
+            "accuracy": 0.6538,
+            "accuracy_ci": [
+              0.6212,
+              0.6849
+            ],
+            "sensitivity": 0.4249,
+            "sensitivity_ci": [
+              0.3788,
+              0.4723
+            ],
+            "specificity": 0.8826,
+            "specificity_ci": [
+              0.8486,
+              0.9098
+            ],
+            "auc": 0.756,
+            "auc_ci": [
+              0.7227,
+              0.7895
+            ],
+            "balanced_accuracy": 0.6538
+          },
+          {
+            "n": 852,
+            "positives": 426,
+            "negatives": 426,
+            "threshold": 0.5,
+            "accuracy": 0.6608,
+            "accuracy_ci": [
+              0.6283,
+              0.6918
+            ],
+            "sensitivity": 0.439,
+            "sensitivity_ci": [
+              0.3926,
+              0.4864
+            ],
+            "specificity": 0.8826,
+            "specificity_ci": [
+              0.8486,
+              0.9098
+            ],
+            "auc": 0.7726,
+            "auc_ci": [
+              0.7407,
+              0.8028
+            ],
+            "balanced_accuracy": 0.6608
+          },
+          {
+            "n": 852,
+            "positives": 426,
+            "negatives": 426,
+            "threshold": 0.5,
+            "accuracy": 0.6408,
+            "accuracy_ci": [
+              0.6081,
+              0.6724
+            ],
+            "sensitivity": 0.3897,
+            "sensitivity_ci": [
+              0.3445,
+              0.4368
+            ],
+            "specificity": 0.892,
+            "specificity_ci": [
+              0.859,
+              0.9181
+            ],
+            "auc": 0.7566,
+            "auc_ci": [
+              0.7233,
+              0.7896
+            ],
+            "balanced_accuracy": 0.6408
+          }
+        ]
+      },
+      "test_called_covid": {
+        "actualmed/covid": {
+          "n": 6,
+          "share": 0.7778
+        },
+        "actualmed/normal": {
+          "n": 21,
+          "share": 0.1905
+        },
+        "cohen/covid": {
+          "n": 66,
+          "share": 0.8838
+        },
+        "cohen/other": {
+          "n": 3,
+          "share": 0.3333
+        },
+        "cohen/pneumonia": {
+          "n": 30,
+          "share": 0.6556
+        },
+        "figure1/covid": {
+          "n": 5,
+          "share": 1.0
+        },
+        "figure1/normal": {
+          "n": 1,
+          "share": 0.3333
+        },
+        "hannover/covid": {
+          "n": 25,
+          "share": 1.0
+        },
+        "nih/normal": {
+          "n": 434,
+          "share": 0.0092
+        },
+        "nih/other": {
+          "n": 203,
+          "share": 0.0131
+        },
+        "nih/pneumonia": {
+          "n": 1,
+          "share": 0.0
+        }
+      }
+    },
+    "frame": {
+      "test": {
+        "accuracy": {
+          "mean": 0.904,
+          "min": 0.8893,
+          "max": 0.9233
+        },
+        "sensitivity": {
+          "mean": 0.9183,
+          "min": 0.8235,
+          "max": 0.9706
+        },
+        "specificity": {
+          "mean": 0.9019,
+          "min": 0.8788,
+          "max": 0.938
+        },
+        "auc": {
+          "mean": 0.9674,
+          "min": 0.9614,
+          "max": 0.9709
+        },
+        "n": 795,
+        "runs": [
+          {
+            "n": 795,
+            "positives": 102,
+            "negatives": 693,
+            "threshold": 0.5,
+            "accuracy": 0.8994,
+            "accuracy_ci": [
+              0.8765,
+              0.9184
+            ],
+            "sensitivity": 0.9706,
+            "sensitivity_ci": [
+              0.9171,
+              0.9899
+            ],
+            "specificity": 0.8889,
+            "specificity_ci": [
+              0.8633,
+              0.9102
+            ],
+            "auc": 0.9709,
+            "auc_ci": [
+              0.9588,
+              0.9815
+            ],
+            "balanced_accuracy": 0.9297
+          },
+          {
+            "n": 795,
+            "positives": 102,
+            "negatives": 693,
+            "threshold": 0.5,
+            "accuracy": 0.8893,
+            "accuracy_ci": [
+              0.8656,
+              0.9093
+            ],
+            "sensitivity": 0.9608,
+            "sensitivity_ci": [
+              0.9035,
+              0.9846
+            ],
+            "specificity": 0.8788,
+            "specificity_ci": [
+              0.8524,
+              0.901
+            ],
+            "auc": 0.9699,
+            "auc_ci": [
+              0.9557,
+              0.9815
+            ],
+            "balanced_accuracy": 0.9198
+          },
+          {
+            "n": 795,
+            "positives": 102,
+            "negatives": 693,
+            "threshold": 0.5,
+            "accuracy": 0.9233,
+            "accuracy_ci": [
+              0.9027,
+              0.9398
+            ],
+            "sensitivity": 0.8235,
+            "sensitivity_ci": [
+              0.7382,
+              0.8854
+            ],
+            "specificity": 0.938,
+            "specificity_ci": [
+              0.9175,
+              0.9536
+            ],
+            "auc": 0.9614,
+            "auc_ci": [
+              0.9428,
+              0.977
+            ],
+            "balanced_accuracy": 0.8807
+          }
+        ]
+      },
+      "granada": {
+        "accuracy": {
+          "mean": 0.6072,
+          "min": 0.561,
+          "max": 0.6408
+        },
+        "sensitivity": {
+          "mean": 0.5125,
+          "min": 0.2653,
+          "max": 0.7089
+        },
+        "specificity": {
+          "mean": 0.7019,
+          "min": 0.5728,
+          "max": 0.8568
+        },
+        "auc": {
+          "mean": 0.6722,
+          "min": 0.6664,
+          "max": 0.681
+        },
+        "n": 852,
+        "runs": [
+          {
+            "n": 852,
+            "positives": 426,
+            "negatives": 426,
+            "threshold": 0.5,
+            "accuracy": 0.6197,
+            "accuracy_ci": [
+              0.5867,
+              0.6517
+            ],
+            "sensitivity": 0.5634,
+            "sensitivity_ci": [
+              0.5159,
+              0.6097
+            ],
+            "specificity": 0.6761,
+            "specificity_ci": [
+              0.6302,
+              0.7188
+            ],
+            "auc": 0.6692,
+            "auc_ci": [
+              0.6313,
+              0.7037
+            ],
+            "balanced_accuracy": 0.6197
+          },
+          {
+            "n": 852,
+            "positives": 426,
+            "negatives": 426,
+            "threshold": 0.5,
+            "accuracy": 0.6408,
+            "accuracy_ci": [
+              0.6081,
+              0.6724
+            ],
+            "sensitivity": 0.7089,
+            "sensitivity_ci": [
+              0.6641,
+              0.75
+            ],
+            "specificity": 0.5728,
+            "specificity_ci": [
+              0.5254,
+              0.6189
+            ],
+            "auc": 0.681,
+            "auc_ci": [
+              0.6466,
+              0.717
+            ],
+            "balanced_accuracy": 0.6408
+          },
+          {
+            "n": 852,
+            "positives": 426,
+            "negatives": 426,
+            "threshold": 0.5,
+            "accuracy": 0.561,
+            "accuracy_ci": [
+              0.5275,
+              0.594
+            ],
+            "sensitivity": 0.2653,
+            "sensitivity_ci": [
+              0.2256,
+              0.3091
+            ],
+            "specificity": 0.8568,
+            "specificity_ci": [
+              0.8204,
+              0.8869
+            ],
+            "auc": 0.6664,
+            "auc_ci": [
+              0.6304,
+              0.7018
+            ],
+            "balanced_accuracy": 0.561
+          }
+        ]
+      },
+      "test_called_covid": {
+        "actualmed/covid": {
+          "n": 6,
+          "share": 0.7778
+        },
+        "actualmed/normal": {
+          "n": 21,
+          "share": 0.4921
+        },
+        "cohen/covid": {
+          "n": 66,
+          "share": 0.8939
+        },
+        "cohen/other": {
+          "n": 3,
+          "share": 0.6667
+        },
+        "cohen/pneumonia": {
+          "n": 30,
+          "share": 0.7778
+        },
+        "figure1/covid": {
+          "n": 5,
+          "share": 1.0
+        },
+        "figure1/normal": {
+          "n": 1,
+          "share": 0.6667
+        },
+        "hannover/covid": {
+          "n": 25,
+          "share": 1.0
+        },
+        "nih/normal": {
+          "n": 434,
+          "share": 0.0438
+        },
+        "nih/other": {
+          "n": 203,
+          "share": 0.0624
+        },
+        "nih/pneumonia": {
+          "n": 1,
+          "share": 0.0
+        }
+      }
+    },
+    "centre": {
+      "test": {
+        "accuracy": {
+          "mean": 0.9224,
+          "min": 0.9006,
+          "max": 0.9384
+        },
+        "sensitivity": {
+          "mean": 0.9444,
+          "min": 0.9314,
+          "max": 0.951
+        },
+        "specificity": {
+          "mean": 0.9192,
+          "min": 0.8932,
+          "max": 0.9394
+        },
+        "auc": {
+          "mean": 0.9838,
+          "min": 0.9795,
+          "max": 0.986
+        },
+        "n": 795,
+        "runs": [
+          {
+            "n": 795,
+            "positives": 102,
+            "negatives": 693,
+            "threshold": 0.5,
+            "accuracy": 0.9384,
+            "accuracy_ci": [
+              0.9194,
+              0.9531
+            ],
+            "sensitivity": 0.9314,
+            "sensitivity_ci": [
+              0.8651,
+              0.9664
+            ],
+            "specificity": 0.9394,
+            "specificity_ci": [
+              0.9191,
+              0.9549
+            ],
+            "auc": 0.9859,
+            "auc_ci": [
+              0.9784,
+              0.9924
+            ],
+            "balanced_accuracy": 0.9354
+          },
+          {
+            "n": 795,
+            "positives": 102,
+            "negatives": 693,
+            "threshold": 0.5,
+            "accuracy": 0.9006,
+            "accuracy_ci": [
+              0.8779,
+              0.9195
+            ],
+            "sensitivity": 0.951,
+            "sensitivity_ci": [
+              0.8903,
+              0.9789
+            ],
+            "specificity": 0.8932,
+            "specificity_ci": [
+              0.868,
+              0.9141
+            ],
+            "auc": 0.986,
+            "auc_ci": [
+              0.9783,
+              0.9923
+            ],
+            "balanced_accuracy": 0.9221
+          },
+          {
+            "n": 795,
+            "positives": 102,
+            "negatives": 693,
+            "threshold": 0.5,
+            "accuracy": 0.9283,
+            "accuracy_ci": [
+              0.9082,
+              0.9443
+            ],
+            "sensitivity": 0.951,
+            "sensitivity_ci": [
+              0.8903,
+              0.9789
+            ],
+            "specificity": 0.925,
+            "specificity_ci": [
+              0.9029,
+              0.9423
+            ],
+            "auc": 0.9795,
+            "auc_ci": [
+              0.9661,
+              0.9897
+            ],
+            "balanced_accuracy": 0.938
+          }
+        ]
+      },
+      "granada": {
+        "accuracy": {
+          "mean": 0.7081,
+          "min": 0.6937,
+          "max": 0.7254
+        },
+        "sensitivity": {
+          "mean": 0.6182,
+          "min": 0.5563,
+          "max": 0.7042
+        },
+        "specificity": {
+          "mean": 0.7981,
+          "min": 0.7465,
+          "max": 0.8545
+        },
+        "auc": {
+          "mean": 0.7718,
+          "min": 0.7498,
+          "max": 0.7876
+        },
+        "n": 852,
+        "runs": [
+          {
+            "n": 852,
+            "positives": 426,
+            "negatives": 426,
+            "threshold": 0.5,
+            "accuracy": 0.7054,
+            "accuracy_ci": [
+              0.6739,
+              0.735
+            ],
+            "sensitivity": 0.5563,
+            "sensitivity_ci": [
+              0.5089,
+              0.6028
+            ],
+            "specificity": 0.8545,
+            "specificity_ci": [
+              0.8178,
+              0.8848
+            ],
+            "auc": 0.7779,
+            "auc_ci": [
+              0.7466,
+              0.8102
+            ],
+            "balanced_accuracy": 0.7054
+          },
+          {
+            "n": 852,
+            "positives": 426,
+            "negatives": 426,
+            "threshold": 0.5,
+            "accuracy": 0.7254,
+            "accuracy_ci": [
+              0.6944,
+              0.7543
+            ],
+            "sensitivity": 0.7042,
+            "sensitivity_ci": [
+              0.6592,
+              0.7456
+            ],
+            "specificity": 0.7465,
+            "specificity_ci": [
+              0.7031,
+              0.7855
+            ],
+            "auc": 0.7876,
+            "auc_ci": [
+              0.7572,
+              0.8169
+            ],
+            "balanced_accuracy": 0.7254
+          },
+          {
+            "n": 852,
+            "positives": 426,
+            "negatives": 426,
+            "threshold": 0.5,
+            "accuracy": 0.6937,
+            "accuracy_ci": [
+              0.6619,
+              0.7237
+            ],
+            "sensitivity": 0.5939,
+            "sensitivity_ci": [
+              0.5466,
+              0.6395
+            ],
+            "specificity": 0.7934,
+            "specificity_ci": [
+              0.7524,
+              0.8292
+            ],
+            "auc": 0.7498,
+            "auc_ci": [
+              0.7156,
+              0.7817
+            ],
+            "balanced_accuracy": 0.6937
+          }
+        ]
+      },
+      "test_called_covid": {
+        "actualmed/covid": {
+          "n": 6,
+          "share": 0.8333
+        },
+        "actualmed/normal": {
+          "n": 21,
+          "share": 0.2857
+        },
+        "cohen/covid": {
+          "n": 66,
+          "share": 0.9293
+        },
+        "cohen/other": {
+          "n": 3,
+          "share": 0.3333
+        },
+        "cohen/pneumonia": {
+          "n": 30,
+          "share": 0.8111
+        },
+        "figure1/covid": {
+          "n": 5,
+          "share": 1.0
+        },
+        "figure1/normal": {
+          "n": 1,
+          "share": 0.0
+        },
+        "hannover/covid": {
+          "n": 25,
+          "share": 1.0
+        },
+        "nih/normal": {
+          "n": 434,
+          "share": 0.0361
+        },
+        "nih/other": {
+          "n": 203,
+          "share": 0.0427
+        },
+        "nih/pneumonia": {
+          "n": 1,
+          "share": 0.3333
+        }
+      }
+    }
+  }
+}
