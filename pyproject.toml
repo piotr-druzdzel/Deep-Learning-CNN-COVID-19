@@ -21,7 +21,7 @@ dependencies = [
 covid-cxr = "covid_cxr.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.11.17,<0.12.0"]
+requires = ["uv_build>=0.11.17,<0.15.0"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
