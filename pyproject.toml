@@ -3,6 +3,8 @@ name = "covid-cxr"
 version = "2.0.0"
 description = "COVID-19 on chest X-rays: classifiers trained on seven open collections, tested on a hospital they have not seen, with controls that expose shortcut learning."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [{ name = "Piotr Drużdżel" }]
 requires-python = ">=3.12"
 dependencies = [

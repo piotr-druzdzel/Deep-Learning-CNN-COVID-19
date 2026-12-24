@@ -35,6 +35,7 @@ Originally a project of June 2020, rebuilt in 2026. Nothing in this repository i
 11. [Run it yourself](#run-it-yourself)
 12. [Limits](#limits)
 13. [References](#references)
+14. [License](#license)
 
 ## How it works
 
@@ -290,3 +291,7 @@ tests/                     80 tests
 - Tabik et al. *COVIDGR dataset and COVID-SDNet methodology for predicting COVID-19 based on chest X-ray images.* IEEE Journal of Biomedical and Health Informatics 24, 2020.
 - Wang et al. *ChestX-ray8: hospital-scale chest X-ray database and benchmarks on weakly-supervised classification and localization of common thorax diseases.* CVPR, 2017.
 - Winther et al. *COVID-19 image repository.* doi:10.6084/m9.figshare.12275009, 2020.
+
+## License
+
+The code is available under the MIT licence, see [`LICENSE`](LICENSE). The X-ray collections are not covered by it: each keeps its own licence, listed under [The data](#the-data), where the X-rays shown in the figures are credited too.
