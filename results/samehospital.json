@@ -1,0 +1,258 @@
+{
+  "architecture": "resnet18",
+  "image_size": 224,
+  "epochs": 12,
+  "views": {
+    "full": {
+      "runs": 25,
+      "accuracy_mean": 0.739012,
+      "accuracy_sd": 0.03528,
+      "auc_mean": 0.822882,
+      "auc_sd": 0.032215,
+      "sensitivity_mean": 0.702041,
+      "specificity_mean": 0.775984,
+      "found": {
+        "n": 426,
+        "share": 0.701878,
+        "ci": [
+          0.656793,
+          0.743355
+        ]
+      },
+      "cleared": {
+        "n": 426,
+        "share": 0.776056,
+        "ci": [
+          0.735091,
+          0.813949
+        ]
+      },
+      "found_by_severity": {
+        "NORMAL-PCR+": {
+          "n": 76,
+          "share": 0.307895,
+          "ci": [
+            0.210913,
+            0.413342
+          ]
+        },
+        "MILD": {
+          "n": 100,
+          "share": 0.568,
+          "ci": [
+            0.472154,
+            0.662667
+          ]
+        },
+        "MODERATE": {
+          "n": 171,
+          "share": 0.830409,
+          "ci": [
+            0.767053,
+            0.879247
+          ]
+        },
+        "SEVERE": {
+          "n": 79,
+          "share": 0.972152,
+          "ci": [
+            0.912314,
+            0.99303
+          ]
+        }
+      },
+      "auc_by_severity": {
+        "NORMAL-PCR+": 0.603117,
+        "MILD": 0.754249,
+        "MODERATE": 0.896511,
+        "SEVERE": 0.962611
+      }
+    },
+    "frame": {
+      "runs": 25,
+      "accuracy_mean": 0.650033,
+      "accuracy_sd": 0.040651,
+      "auc_mean": 0.717555,
+      "auc_sd": 0.043671,
+      "sensitivity_mean": 0.65745,
+      "specificity_mean": 0.642616,
+      "found": {
+        "n": 426,
+        "share": 0.657277,
+        "ci": [
+          0.610981,
+          0.700762
+        ]
+      },
+      "cleared": {
+        "n": 426,
+        "share": 0.642723,
+        "ci": [
+          0.596607,
+          0.687219
+        ]
+      },
+      "found_by_severity": {
+        "NORMAL-PCR+": {
+          "n": 76,
+          "share": 0.415789,
+          "ci": [
+            0.316486,
+            0.533216
+          ]
+        },
+        "MILD": {
+          "n": 100,
+          "share": 0.632,
+          "ci": [
+            0.532205,
+            0.718176
+          ]
+        },
+        "MODERATE": {
+          "n": 171,
+          "share": 0.719298,
+          "ci": [
+            0.647702,
+            0.781258
+          ]
+        },
+        "SEVERE": {
+          "n": 79,
+          "share": 0.787342,
+          "ci": [
+            0.682128,
+            0.861078
+          ]
+        }
+      },
+      "auc_by_severity": {
+        "NORMAL-PCR+": 0.570722,
+        "MILD": 0.693755,
+        "MODERATE": 0.759868,
+        "SEVERE": 0.796924
+      }
+    },
+    "centre": {
+      "runs": 25,
+      "accuracy_mean": 0.745767,
+      "accuracy_sd": 0.031725,
+      "auc_mean": 0.818516,
+      "auc_sd": 0.0336,
+      "sensitivity_mean": 0.706572,
+      "specificity_mean": 0.784963,
+      "found": {
+        "n": 426,
+        "share": 0.706573,
+        "ci": [
+          0.661642,
+          0.747811
+        ]
+      },
+      "cleared": {
+        "n": 426,
+        "share": 0.784977,
+        "ci": [
+          0.742516,
+          0.820482
+        ]
+      },
+      "found_by_severity": {
+        "NORMAL-PCR+": {
+          "n": 76,
+          "share": 0.307895,
+          "ci": [
+            0.210913,
+            0.413342
+          ]
+        },
+        "MILD": {
+          "n": 100,
+          "share": 0.566,
+          "ci": [
+            0.472154,
+            0.662667
+          ]
+        },
+        "MODERATE": {
+          "n": 171,
+          "share": 0.849123,
+          "ci": [
+            0.786539,
+            0.894078
+          ]
+        },
+        "SEVERE": {
+          "n": 79,
+          "share": 0.959494,
+          "ci": [
+            0.894199,
+            0.987002
+          ]
+        }
+      },
+      "auc_by_severity": {
+        "NORMAL-PCR+": 0.587725,
+        "MILD": 0.749237,
+        "MODERATE": 0.895881,
+        "SEVERE": 0.961259
+      }
+    }
+  },
+  "without_network": {
+    "file_header": {
+      "n": 852,
+      "positives": 426,
+      "negatives": 426,
+      "threshold": 0.5,
+      "accuracy": 0.523474,
+      "accuracy_ci": [
+        0.489907,
+        0.55683
+      ],
+      "sensitivity": 0.5,
+      "sensitivity_ci": [
+        0.452732,
+        0.547268
+      ],
+      "specificity": 0.546948,
+      "specificity_ci": [
+        0.499468,
+        0.593589
+      ],
+      "auc": 0.504006,
+      "auc_ci": [
+        0.465469,
+        0.544069
+      ],
+      "balanced_accuracy": 0.523474
+    },
+    "file_header_and_brightness": {
+      "n": 852,
+      "positives": 426,
+      "negatives": 426,
+      "threshold": 0.5,
+      "accuracy": 0.529343,
+      "accuracy_ci": [
+        0.49577,
+        0.562652
+      ],
+      "sensitivity": 0.530516,
+      "sensitivity_ci": [
+        0.483063,
+        0.577424
+      ],
+      "specificity": 0.528169,
+      "specificity_ci": [
+        0.480724,
+        0.575111
+      ],
+      "auc": 0.543548,
+      "auc_ci": [
+        0.505758,
+        0.581141
+      ],
+      "balanced_accuracy": 0.529343
+    }
+  }
+}
