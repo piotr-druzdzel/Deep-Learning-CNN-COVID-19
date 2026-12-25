@@ -40,17 +40,19 @@ Originally a project of June 2020, rebuilt in 2026. Nothing in this repository i
 ## How it works
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
 flowchart LR
-    collections["7 open collections<br/>12,374 X-rays"] --> download["Download<br/>verify checksums"]
-    download --> table["One table<br/>source, patient, label,<br/>view, age, sex, licence"]
-    table --> copies["131 copies removed<br/>split by patient"]
-    copies --> classic["Classic setup<br/>children against COVID-19"]
+    collections["7 open collections<br/>12,374 X-rays,<br/>checksums verified"] --> table["One table<br/>source, patient,<br/>label, view, age,<br/>sex, licence"]
+    table --> copies["131 copies<br/>removed, split<br/>by patient"]
+    copies --> classic["Classic setup<br/>children against<br/>COVID-19"]
     copies --> five["Five collections<br/>adults, no children"]
     copies --> granada["One hospital<br/>Granada, both classes"]
-    classic --> controls["Every network tested on:<br/>whole X-ray, lungs blacked out,<br/>border blacked out,<br/>file header alone"]
+    classic --> controls["Every network<br/>tested on whole X-ray,<br/>lungs blacked out,<br/>border blacked out,<br/>file header alone"]
     five --> controls
     granada --> controls
-    controls --> numbers["results/<br/>figures and tables"]
+    controls --> numbers["results/<br/>figures<br/>and tables"]
+    numbers ~~~ pad["...................."]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 - **The networks.** A small CNN trained from scratch (three convolution layers and one dense layer, 4.8 million weights, 150 x 150 pixels), and a ResNet-18 pretrained on ImageNet (224 x 224 pixels).
