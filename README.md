@@ -1,6 +1,6 @@
 # COVID-19 from chest X-rays with deep learning
 
-[![CI](https://github.com/piotr-druzdzel/Deep-Learning-CNN-COVID-19/actions/workflows/ci.yml/badge.svg)](https://github.com/piotr-druzdzel/Deep-Learning-CNN-COVID-19/actions/workflows/ci.yml)
+[![CI](https://github.com/piotr-druzdzel/Deep-Learning-CNN/actions/workflows/ci.yml/badge.svg)](https://github.com/piotr-druzdzel/Deep-Learning-CNN/actions/workflows/ci.yml)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.16-ee4c2c)
 
